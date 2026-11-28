@@ -20,7 +20,7 @@
 # Installation
  * Clone this reposltory :-   https://github.com/BanukaPunniyaseelan/Offline-chatbot.git
  * Install the Python dependency :-   pip install ollama
- * Pull the Llama3.2 model :-    ollama pull llama3.2
+ * Pull the Llama3.2 model :-    !ollama pull llama3.2
  * Run the chatbot :-    python chatbot.py
 
 # How It Works
